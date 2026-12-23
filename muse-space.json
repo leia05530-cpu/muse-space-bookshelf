@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "实体书架",
+  "version": "1.0.0",
+  "category": "学习",
+  "tags": [
+    "书架",
+    "阅读记录",
+    "摘录"
+  ],
+  "summary": "木搁板书架摆藏书，摘录与阅读分析都有",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

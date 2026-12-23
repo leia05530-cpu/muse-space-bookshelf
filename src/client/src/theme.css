@@ -1,0 +1,107 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #e9e0cb;
+  --wall: #31473c;
+  --wall-deep: #22352c;
+  --surface: #f6efdd;
+  --surface-2: #efe4c9;
+  --text: #2a2419;
+  --dim: #7a6f58;
+  --border: #d8c9a4;
+  --accent: #b3402e;
+  --on-accent: #fdf6e3;
+  --brass: #a97f35;
+  --wood: #7a4a28;
+  --wood-dark: #54300f;
+  --wood-light: #9a6538;
+  --radius: 12px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #131b17;
+    --wall: #1e2b26;
+    --wall-deep: #141f1a;
+    --surface: #22302a;
+    --surface-2: #2a3a32;
+    --text: #efe6d0;
+    --dim: #a89a7d;
+    --border: #3a4a41;
+    --accent: #d4604a;
+    --on-accent: #fdf6e3;
+    --brass: #c19a4b;
+    --wood: #6b4226;
+    --wood-dark: #472a12;
+    --wood-light: #8a5a33;
+  }
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+  body {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  }
+}
+
+.font-serif-cn {
+  font-family: "Songti SC", "STSong", "Noto Serif SC", "SimSun", serif;
+}
+
+/* 书架墙面 + 木搁板：每 208px 一层，底部 16px 是木板 */
+.shelf-wall {
+  background:
+    linear-gradient(180deg, rgba(255, 240, 200, 0.10), transparent 120px),
+    repeating-linear-gradient(
+      180deg,
+      transparent 0,
+      transparent 192px,
+      var(--wood-light) 192px,
+      var(--wood) 196px,
+      var(--wood-dark) 208px
+    ),
+    linear-gradient(180deg, var(--wall), var(--wall-deep));
+}
+
+.spine-title {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  letter-spacing: 0.14em;
+}
+
+.paper-card {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.35), transparent 40%),
+    var(--surface);
+  border: 1px solid var(--border);
+}
+
+input[type="range"] {
+  accent-color: var(--accent);
+}

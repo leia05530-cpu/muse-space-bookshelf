@@ -1,0 +1,8 @@
+{
+  "description": "木搁板书脊封面切换阅读分析摘录",
+  "entry": "client/dist/index.html",
+  "name": "实体书架",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "bookshelf"
+}
